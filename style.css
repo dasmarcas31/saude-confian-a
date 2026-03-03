@@ -1,0 +1,9 @@
+body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-primary { background-color: #1e3799; }
+        .text-primary { color: #1e3799; }
+        .border-primary { border-color: #1e3799; }
+        .bg-soft-blue { background-color: #f0f4f8; }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .transition-smooth { transition: all 0.3s ease; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
